@@ -1449,6 +1449,13 @@ const designs = [
     status: "live",
     url: "https://www.spoonflower.com/en/collections/1559341-half-brick-whimsical-botanical-flower-by-studiolhb"        
    },
-
+              {
+    name: "Celebration Birthday Candles",
+    img: "Celebration Birthday Candles.jpeg",
+    alt: "Celebration Birthday Candles — One way pattern on a table runner and napkins by Studio LHB",
+    cats: ["baby-kids", "holiday"], 
+    status: "live",
+    url: "https://www.spoonflower.com/en/collections/1561445-celebration-birthday-candles-by-studiolhb"        
+   },
 ];
 
