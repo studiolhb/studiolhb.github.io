@@ -1457,5 +1457,32 @@ const designs = [
     status: "live",
     url: "https://www.spoonflower.com/en/collections/1561445-celebration-birthday-candles-by-studiolhb"        
    },
+
+                {
+    name: "Ginkgo Leaves Asian Inspired Botanical Garden",
+    img: "Ginkgo Leaves Asian Inspired Botanical Garden.jpeg",
+    alt: "Ginkgo Leaves Asian Inspired Botanical Garden — Two way pattern on a table runner and napkins by Studio LHB",
+    cats: ["botanical", "spring"], 
+    status: "live",
+    url: "https://www.spoonflower.com/en/collections/1563240-ginkgo-leaves-asian-inspired-botanical-garden-by-studiolhb"        
+   },
+
+                  {
+    name: "Green Vintage Stripes and Textured Hand Drawn Dots",
+    img: "Green Vintage Stripes and Textured Hand Drawn Dots.jpeg",
+    alt: "Green Vintage Stripes and Textured Hand Drawn Dots — Two way pattern on a throw pillow by Studio LHB",
+    cats: ["vintage-retro", "geometric"], 
+    status: "live",
+    url: "https://www.spoonflower.com/en/collections/1563229-vintage-stripes-textured-hand-drawn-dots-by-studiolhb"        
+   },
+
+                    {
+    name: "Multicolored Textured Decorative Pebbles Rocks",
+    img: "Multicolored Textured Decorative Pebbles Rocks.jpeg",
+    alt: "Multicolored Textured Decorative Pebbles Rocks — Toss pattern on throw blanket by Studio LHB",
+    cats: ["baby-kids", "rainbow"], 
+    status: "live",
+    url: ""        
+   },
 ];
 
